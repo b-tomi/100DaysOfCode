@@ -34,7 +34,7 @@
         "jquery": "3.5.1"
     },
     "devDependencies": {
-        "browser-sync": "2.26.13",
+        "browser-sync": "2.27.7",
         "del": "6.0.0",
         "gulp": "4.0.2",
         "gulp-autoprefixer": "7.0.1",
